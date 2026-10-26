@@ -11,7 +11,7 @@
 #define TRUE 1
 #define FALSE 0
 
-/* File loading */
+/* Carregamento do arquivo */
 int CarregaPrograma(char *);
 
 /* Funcoes */

@@ -1,7 +1,7 @@
 #ifndef MODEL_H
 #define MODEL_H
 
-#include "Mnemonics.h"
+#include "Mneumonicos.h"
 #include "ModelInterface.h"
 
 #include <stdio.h>

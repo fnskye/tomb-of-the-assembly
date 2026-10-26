@@ -4,13 +4,13 @@
 #define LABEL_CODE 	100
 #define EQU_CODE 	101
 
-/* Pseudo-instructions (internal opcodes) */
+/* Pseudo-instrucoes (op code 'interno') */
 #define VAR_CODE	102
 #define STATIC_CODE 	103
 #define STRING_CODE 	104
 #define ALLOC_CODE	105
 
-/* Pseudo-instructions (string names) */
+/* Pseudo-instrucoes (strings) */
 #define EQU_STR		"EQU"
 #define VAR_STR 	"VAR"
 #define STATIC_STR 	"STATIC"

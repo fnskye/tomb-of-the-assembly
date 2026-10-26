@@ -9,7 +9,7 @@
 #ifndef _DEFS_
 #define _DEFS_
 
-/* General instruction definitions (internal opcodes). */
+/* Definicoes gerais das instrucoes (op code 'interno') */
 
 #define LOAD_CODE               1
 #define STORE_CODE              2
@@ -324,7 +324,7 @@
 #define CLEARC_STR              "CLEARC"
 
 
-/* Register code definitions. */
+/* Definicoes dos codigos dos registradores */
 #define REG0_CODE 0
 #define REG1_CODE 1
 #define REG2_CODE 2
@@ -337,7 +337,7 @@
 #define SP_CODE 9
 /* #define REGZ_CODE 9 */
 
-/* Register definitions (binary strings). */
+/* Definicoes dos registradores (binarios em strings) */
 #define REG0 "000"
 #define REG1 "001"
 #define REG2 "010"
@@ -347,7 +347,7 @@
 #define REG6 "110"
 #define REG7 "111"
 
-/* Register name definitions. */
+/* Definicoes das strings de registradores */
 #define REG0_STR "R0"
 #define REG1_STR "R1"
 #define REG2_STR "R2"
@@ -362,10 +362,11 @@
 
 /*
 
-  Memory model
+  Modelo de memoria
 
-  Note: This model does not have to be followed, but the 'alloc'
-  pseudo-instruction must not be used in that case.
+  Obs.: Este modelo nao precisa ser seguido, mas a
+  pseudo-instrucao 'alloc' nao devera ser usada
+  neste caso.
 
   [00000 - 16384] : Programa e variaveis (16kw 32kb)
   [16385 - 24576] : Dados estaticos (8kw 16kb)
@@ -383,33 +384,33 @@
 
 */
 
-/* Memory definitions. */
-/* End of program space. */
+/* Definicoes da memoria */
+/* Final do espaco de programa */
 #define END_PROGRAM_END                 16384
-/* Start of static data space (alloc). */
+/* Inicio do espaco de dados estativos (alloc) */
 #define END_STATIC_DATA_START           16385
-/* End of static data space. */
+/* Final do espaco de dados estaticos */
 #define END_STATIC_DATA_END             24576
-/* Start of dynamic data space. */
+/* Inicio do espaco de dados dinamicos */
 #define END_DYN_DATA_START              24577
-/* End of dynamic data space. */
+/* Final do espaco de dados dinamicos */
 #define END_DYN_DATA_END                30681
-/* End of program and data space. */
+/* Final do especo para programas e dados */
 #define END_PROGRAM_DATA_END            30681
-/* Writing to this address triggers a system interrupt. */
+/* Se escrever neste endereco entao causa interrupcao de sistema */
 #define END_SYSTEM_CALL                 30682
-/* Stack (8-word gap). */
+/* Pilha (folga de 8 palavras) */
 #define END_STACK_END                   30690
 #define END_STACK_START                 32738
-/* Memory-mapped serial and timer registers. */
+/* Mapeamento em memoria dos registradores de serial e timer */
 #define END_SERIAL_RX                   32746
 #define END_SERIAL_TX                   32747
 #define END_TIMER_REG                   32748
-/* Memory addresses for passing up to 10 arguments. */
+/* Enderecos de posicoes para passagem de argumentos (ate 10 argumentos) */
 #define END_ARG(X)                      ((X) + (32749))
-/* Memory address for function return values. */
+/* Endereco de posicao para retorno de funcoes */
 #define END_RET                         32759
-/* Interrupt addresses. */
+/* Enderecos das interrupcoes */
 #define END_INTP_TIMER                  32760
 #define END_INTP_KEYB                   32761
 #define END_INTP_SYST                   32762
@@ -419,20 +420,20 @@
 #define END_INTP_SERIAL                 32766
 #define END_INTP_RESET                  32767
 
-/* Names of fixed labels. */
-/* Start of dynamic memory. */
+/* Strings para labels fixos */
+/* Inicio da memoria dinamica */
 #define L_DYN_DATA_START_STR            "Dynamic_data_start"
 #define L_DYN_DATA_END_STR              "Dynamic_data_end"
-/* System call. */
+/* Chamada do sistema */
 #define L_SYSTEM_CALL_STR               "System_call"
-/* Stack. */
+/* Pilha */
 #define L_STACK_END_STR                 "Stack_end"
 #define L_STACK_START_STR               "Stack_start"
-/* Memory-mapped registers. */
+/* Registradores mapeados em memoria */
 #define L_SERIAL_RX_STR                 "Serial_RX"
 #define L_SERIAL_TX_STR                 "Serial_TX"
 #define L_TIMER_REG_STR                 "Timer"
-/* Arguments. */
+/* Argumentos */
 #define L_ARG0_STR                      "Arg0"
 #define L_ARG1_STR                      "Arg1"
 #define L_ARG2_STR                      "Arg2"
@@ -443,9 +444,9 @@
 #define L_ARG7_STR                      "Arg7"
 #define L_ARG8_STR                      "Arg8"
 #define L_ARG9_STR                      "Arg9"
-/* Return value. */
+/* Retorno */
 #define L_RET_STR                       "Ret"
-/* Interrupts. */
+/* Interrupcoes */
 #define L_INTP_TIMER_STR                "Interrupt_Timer"
 #define L_INTP_KEYB_STR                 "Interrupt_Keyboard"
 #define L_INTP_SYST_STR                 "Interrupt_System"
@@ -455,7 +456,7 @@
 #define L_INTP_SERIAL_STR               "Interrupt_Serial_Ready"
 #define L_INTP_RESET_STR                "Interrupt_Reset"
 
-/* Memory size. */
+/* Tamanho da memoria */
 #define MEM_SIZE 32768
 
 #endif
